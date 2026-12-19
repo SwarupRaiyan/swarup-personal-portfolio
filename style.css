@@ -52,7 +52,7 @@ h1{font-size:clamp(50px,7.6vw,124px);line-height:.92;font-weight:750;font-stretc
 .note{margin-top:26px!important;font-size:15px;color:var(--soft);max-width:1280px!important}
 .school,.skills{display:grid;grid-template-columns:1.5fr 1.2fr .8fr;gap:28px 5vw;margin-top:clamp(40px,5vw,72px)!important;padding-top:28px;border-top:2px solid var(--ink)}
 .school dt{color:var(--soft)}.school b{display:block;font-weight:600}
-.skills{grid-template-columns:repeat(4,1fr);margin-top:0!important}.skills dt{font-weight:600}
+.skills{grid-template-columns:repeat(3,1fr);margin-top:0!important}.skills dt{font-weight:600}
 
 .about,.music{display:grid;background:var(--blue);color:#fff}
 .about{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
@@ -62,6 +62,12 @@ h1{font-size:clamp(50px,7.6vw,124px);line-height:.92;font-weight:750;font-stretc
 .about>div,.music>div{padding:clamp(48px,7vw,110px) var(--gutter);align-self:center}
 .about h2,.music h2{margin-bottom:26px;max-width:14ch}
 
+
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:44px 3vw}
+.work a{grid-column:span 2;text-decoration:none}.work a:nth-child(-n+2){grid-column:span 3}
+.work img{width:100%;border:1px solid var(--line)}
+.work h3{margin:18px 0 6px}.work a:hover h3{text-decoration:underline;text-underline-offset:5px}
+.work p{color:var(--soft)}
 
 .tint{background:var(--tint)}
 .roles li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 4vw;padding:22px 0;border-top:1px solid #9db6c1}
@@ -81,7 +87,8 @@ footer p{max-width:1280px}footer .actions{max-width:1280px}
   .hero{grid-template-columns:1fr;min-height:0}
   .hero img{order:-1;height:56svh;max-height:520px;object-position:60% 100%}
   .intro{gap:24px;padding-top:12px;padding-bottom:48px}
-  .head,.terms,.about,.music,.next,.school,.skills{grid-template-columns:1fr}
+  .head,.terms,.about,.music,.work,.next,.school,.skills{grid-template-columns:1fr}
+  .work a:nth-child(n){grid-column:auto}
   .about img{max-height:420px;object-position:50% 30%}
 }
 @media(max-width:520px){nav{gap:0 18px}.roles li{grid-template-columns:1fr}}
